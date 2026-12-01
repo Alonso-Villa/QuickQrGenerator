@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-blue: #032137;
+  --color-light-blue: #0282c7;
+  --color-flash-green: #1fd1b9;
+  --color-background-grey: #f8f8f8;
+
+  /* Flutter's ResponsiveWidget switched to the large layout above 800px. */
+  --breakpoint-wide: 801px;
+}
+
+@theme inline {
+  --font-sans: var(--font-futura), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-background-grey text-dark-blue font-sans antialiased;
+  }
+
+  dialog::backdrop {
+    background: rgb(0 0 0 / 0.45);
+  }
+}
+
+/* Tints a monochrome PNG (like Flutter's Image.asset(color: …)). */
+@utility tinted-image {
+  background-color: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}

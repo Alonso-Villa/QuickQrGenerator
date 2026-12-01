@@ -1,5 +1,30 @@
 {
+  "name": "quick-qr-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free QR code generator",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve@latest out",
+    "lint": "eslint",
+    "deploy": "next build && firebase deploy --only hosting"
+  },
   "dependencies": {
-    "firebase": "^10.7.1"
+    "firebase": "^13.4.0",
+    "next": "^16.4.6",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4.3.3",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
   }
 }

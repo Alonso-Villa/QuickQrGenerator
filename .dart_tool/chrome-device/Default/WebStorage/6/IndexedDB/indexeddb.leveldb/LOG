@@ -1,0 +1,24 @@
+2026/12/01-13:59:45.156 52afeb Reusing MANIFEST /private/var/folders/c1/qvw4tlvs4r70mtmsf03jj9hc0000gn/T/flutter_tools.vSTg1C/flutter_tools_chrome_device.MuSbUM/Default/WebStorage/6/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/12/01-13:59:45.156 52afeb Recovering log #6
+2026/12/01-13:59:45.156 52afeb Reusing old log /private/var/folders/c1/qvw4tlvs4r70mtmsf03jj9hc0000gn/T/flutter_tools.vSTg1C/flutter_tools_chrome_device.MuSbUM/Default/WebStorage/6/IndexedDB/indexeddb.leveldb/000006.log 
+2026/12/01-13:59:45.186 52afef Level-0 table #10: started
+2026/12/01-13:59:45.189 52afef Level-0 table #10: 3082 bytes OK
+2026/12/01-13:59:45.192 52afef Delete type=0 #6
+2026/12/01-13:59:45.192 52afef Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 227 : 1
+2026/12/01-13:59:45.192 52afef Compacting 1@0 + 1@1 files
+2026/12/01-13:59:45.194 52afef Generated table #11@0: 88 keys, 2277 bytes
+2026/12/01-13:59:45.194 52afef Compacted 1@0 + 1@1 files => 2277 bytes
+2026/12/01-13:59:45.196 52afef compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/01-13:59:45.196 52afef Delete type=2 #10
+2026/12/01-13:59:45.196 52afea Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 227 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/01-13:59:45.197 52afea Level-0 table #13: started
+2026/12/01-13:59:45.200 52afea Level-0 table #13: 2016 bytes OK
+2026/12/01-13:59:45.201 52afea Delete type=2 #7
+2026/12/01-13:59:45.201 52afea Delete type=0 #9
+2026/12/01-13:59:45.202 52afea Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at '\x00\x07\x00\x00\x05' @ 252 : 1
+2026/12/01-13:59:45.202 52afea Compacting 1@0 + 1@1 files
+2026/12/01-13:59:45.203 52afea Generated table #14@0: 97 keys, 2693 bytes
+2026/12/01-13:59:45.203 52afea Compacted 1@0 + 1@1 files => 2693 bytes
+2026/12/01-13:59:45.204 52afea compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/01-13:59:45.204 52afea Delete type=2 #13
+2026/12/01-13:59:45.204 52afea Manual compaction at level-0 from '\x00\x07\x00\x00\x05' @ 252 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
